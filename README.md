@@ -1,3 +1,7 @@
+<h1 align="center">N E H I F Y</h1>
+<p align="center">
+ <a href="https://github.com/nehifydev"><img src="https://komarev.com/ghpvc/?username=nehifydev" alt="page views" /></a>
+</p>
 <!--
 **NehifyDev/NehifyDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
